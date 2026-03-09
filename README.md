@@ -1,36 +1,129 @@
-# Landing Page  
+# AL-OSTAZ — Not Just A Mobile Store
 
-## Overview  
-Landing Page is a professionally designed, simple, and responsive webpage for showcasing services or products.  
-It serves as an ideal first impression for companies or project websites.  
+> A full-featured e-commerce platform for mobile maintenance, accessories, and training. Built as part of the **ALX Software Engineering Program**.
 
-## Features  
-- **Fully Responsive Design:** Works seamlessly on mobile, tablet, and desktop devices.  
-- **Clean and Attractive Layout:** Focused on enhancing user experience (UX).  
-- **Organized Structure:** Built with HTML and CSS for easy customization.  
+---
 
-## Page Structure  
-### Main Sections:  
-1. **Header:** Contains the logo and navigation menu.  
-2. **Hero Section:** Features a bold message to grab attention.  
-3. **Features Section:** Highlights the key features or services.  
-4. **About Section:** Provides details about the company or project.  
-5. **Footer:** Includes social media links and contact information.  
+## 🔴 Live Demo
 
-## Technologies Used  
-- **HTML5:** For the page's structure.  
-- **CSS3:** For styling and layout design.  
+> _Coming soon — deploy link will be added here_
 
-## How to Use  
-1. Download or clone the repository.  
-2. Open the `index.html` file in any web browser.  
-3. Enjoy the design or customize it to fit your project needs.  
+---
 
-## Live Preview  
-[View the live demo here](https://revolk.github.io/Landing-page/)  
+## 📸 Preview
 
-## Contribution  
-Contributions are welcome! Feel free to open an issue or submit a pull request with your suggestions or improvements.  
+![Al-Ostaz Landing Page](./images/preview.png)
 
-## License  
-This project is open-source and available for modification or use for any purpose.# Landing-page
+---
+
+## 🧩 What Is Al-Ostaz?
+
+**Al-Ostaz** (الأستاذ) is a one-stop e-commerce solution for everything mobile:
+
+| Service | Description |
+|---|---|
+| 📱 Mobile Store | Maintenance, repairs, spare parts & accessories |
+| 🎓 Courses & Training | Hands-on mobile tech training from expert practitioners |
+| ⭐ 5-Star Service | Professional, same-day, warranted service |
+
+---
+
+## 🗂️ Project Structure
+
+```
+E-Commerce-Project/
+├── index.html          # Main HTML structure
+├── style.css           # All styles — design tokens, layout, animations
+├── app.js              # All JavaScript — 13 organized modules
+├── images/             # Team photos and assets
+│   ├── pico.jpg        # Ramy's photo
+│   └── Muna.jfif       # Muna's photo
+└── README.md           # You are here
+```
+
+---
+
+## ✨ Features
+
+- **Responsive Design** — works on all screen sizes
+- **Custom Cursor** — animated dot + ring with hover effects
+- **Page Loader** — smooth entry animation on first load
+- **Hero Canvas** — floating particle background
+- **Active Nav** — navigation highlights current section on scroll
+- **Magnetic Buttons** — CTA buttons attract to cursor
+- **Scroll Reveal** — elements animate in as you scroll
+- **Stat Counter** — numbers count up when visible
+- **Marquee Strip** — infinite scrolling ticker
+- **SEO Ready** — full meta tags, og:title, theme-color
+
+---
+
+## 🛠️ Tech Stack
+
+| Technology | Usage |
+|---|---|
+| HTML5 | Semantic structure |
+| CSS3 | Custom properties, Grid, Flexbox, Animations |
+| Vanilla JavaScript | All interactivity — no frameworks, no dependencies |
+| Google Fonts | Anton · DM Sans · Space Mono |
+
+---
+
+## 🚀 Getting Started
+
+### Run Locally
+
+```bash
+# Clone the repository
+git clone https://github.com/Muna-Elmetwally/E-Commerce-Project.git
+
+# Navigate to project folder
+cd E-Commerce-Project
+
+# Open in browser
+open index.html
+# or just double-click index.html
+```
+
+No build tools. No npm. No dependencies. Just open and run.
+
+---
+
+## 🗺️ Roadmap
+
+- [x] Landing page
+- [x] Responsive design
+- [x] Animations & interactions
+- [ ] AI Chatbot — intelligent 24/7 customer support
+- [ ] Dark Mode — full dark experience
+- [ ] Mobile App — native iOS & Android
+- [ ] Backend — product catalog, cart, checkout
+- [ ] Authentication — user accounts
+
+---
+
+## 👥 Team
+
+| Name | Role | Links |
+|---|---|---|
+| **Muna Elmetwally** | Front-End Developer | [LinkedIn](https://www.linkedin.com/in/mona-elmetwally-05a6571a6) · [GitHub](https://github.com/Muna-Elmetwally) |
+| **Ramy Al Turkey** | Back-End Developer | [LinkedIn](https://www.linkedin.com/in/ramy-mohamed2023/) · [GitHub](https://github.com/revolk) |
+
+---
+
+## 📬 Contact
+
+- **Ramy** — finalrevolk@gmail.com
+- **Muna** — munaelmetwally2397@gmail.com
+
+---
+
+## 📄 License
+
+This project was built for educational purposes as part of the **ALX Software Engineering Program**.
+
+---
+
+<div align="center">
+  <strong>AL·OSTAZ</strong> — Built with obsession in Cairo 🇪🇬
+</div>

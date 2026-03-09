@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <meta name="description" content="Al-Ostaz — The ultimate mobile store. Maintenance, accessories, and training under one roof. Cairo, Egypt."/>
+  <meta name="keywords" content="mobile store, mobile repair, accessories, training, cairo, egypt, ALX"/>
+  <meta name="author" content="Ramy Al Turkey, Muna Elmetwally"/>
+  <meta property="og:title" content="Al-Ostaz — Not Just A Mobile Store"/>
+  <meta property="og:description" content="Maintenance, accessories, courses — every mobile need under one roof."/>
+  <meta property="og:type" content="website"/>
+  <meta name="theme-color" content="#E8001D"/>
+  <title>Al-Ostaz — The Mobile Store</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- PAGE LOADER -->
+  <div id="loader">
+    <div class="ld-inner">
+      <div class="ld-logo">AL<em>·</em>OSTAZ</div>
+      <div class="ld-bar"><div class="ld-fill"></div></div>
+    </div>
+  </div>
+
+  <!-- CURSORS -->
+  <div id="cd"></div>
+  <div id="cr"></div>
+
+  <!-- ═══ NAV ═══════════════════════════════════════════ -->
+  <nav id="nav">
+    <div class="nl">AL<em>·</em>OSTAZ</div>
+    <ul class="nm">
+      <li><a href="#home"   data-nav="home">Home</a></li>
+      <li><a href="#features" data-nav="features">Features</a></li>
+      <li><a href="#about"  data-nav="about">About</a></li>
+      <li><a href="#team"   data-nav="team">Team</a></li>
+      <li><a href="#contact" data-nav="contact">Contact</a></li>
+    </ul>
+    <a href="https://github.com/Muna-Elmetwally/E-Commerce-Project" target="_blank" class="nc mag">
+      View Project ↗
+    </a>
+    <button class="nhbg" id="nhbg" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile nav -->
+  <div class="mnav" id="mnav">
+    <a href="#home">Home</a>
+    <a href="#features">Features</a>
+    <a href="#about">About</a>
+    <a href="#team">Team</a>
+    <a href="#contact">Contact</a>
+  </div>
+
+  <!-- ═══ HERO ══════════════════════════════════════════ -->
+  <section class="hero" id="home">
+    <canvas id="hero-canvas"></canvas>
+    <div class="hero-ar" aria-hidden="true">الأستاذ</div>
+    <div class="hero-line" aria-hidden="true"></div>
+
+    <div class="h-tag">ALX Software Engineering · Cairo 2024</div>
+
+    <h1 class="h-title">
+      <span class="sm">Not Just A</span>
+      <span class="out">Mobile</span>
+      <span class="red">Store.</span>
+    </h1>
+
+    <div class="h-bar">
+      <div class="hb-left">
+        <p class="hb-desc">Maintenance, accessories, courses — every mobile need under one roof, handled with obsession.</p>
+      </div>
+      <div class="hb-mid">
+        <div class="hb-stats">
+          <div class="hbs">
+            <span class="hbs-n" data-count="3">0</span>
+            <span class="hbs-l">Services</span>
+          </div>
+          <div class="hbs">
+            <span class="hbs-n" data-count="2">0</span>
+            <span class="hbs-l">Developers</span>
+          </div>
+          <div class="hbs">
+            <span class="hbs-n">ALX</span>
+            <span class="hbs-l">Program</span>
+          </div>
+        </div>
+      </div>
+      <div class="hb-right">
+        <a href="https://github.com/Muna-Elmetwally/E-Commerce-Project"
+           target="_blank" class="hb-cta mag">
+          Explore Project
+          <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
+            <path d="M2 10L10 2M10 2H4M10 2v6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+        </a>
+        <div class="hb-scroll"><span></span>Scroll to explore</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ MARQUEE ═══════════════════════════════════════ -->
+  <div class="mrq" aria-hidden="true">
+    <div class="mrq-t">
+      <span>Mobile Maintenance</span><span class="sep">◆</span>
+      <span>Accessories</span><span class="sep">◆</span>
+      <span>Courses &amp; Training</span><span class="sep">◆</span>
+      <span>5-Star Service</span><span class="sep">◆</span>
+      <span>Not Just A Store</span><span class="sep">◆</span>
+      <span>ALX SE Program</span><span class="sep">◆</span>
+      <span>Mobile Maintenance</span><span class="sep">◆</span>
+      <span>Accessories</span><span class="sep">◆</span>
+      <span>Courses &amp; Training</span><span class="sep">◆</span>
+      <span>5-Star Service</span><span class="sep">◆</span>
+      <span>Not Just A Store</span><span class="sep">◆</span>
+      <span>ALX SE Program</span><span class="sep">◆</span>
+    </div>
+  </div>
+
+  <!-- ═══ FEATURES ═════════════════════════════════════ -->
+  <section class="features" id="features">
+    <div class="sec-head rv">
+      <div class="sh-left">
+        <div class="sh-eye">What We Offer</div>
+        <h2 class="sh-title">Everything<br/>You <em>Need.</em></h2>
+      </div>
+      <p class="sh-sub">Three core pillars. One destination. Zero compromises.</p>
+    </div>
+
+    <div class="feat-list">
+
+      <div class="fi rv">
+        <div class="fi-num" aria-hidden="true">01</div>
+        <div class="fi-left">
+          <div class="fi-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+              <rect x="5" y="2" width="14" height="20" rx="3" stroke="currentColor" stroke-width="1.8"/>
+              <circle cx="12" cy="18" r="1.2" fill="currentColor"/>
+              <line x1="9" y1="6" x2="15" y2="6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3>Mobile Store</h3>
+          <p>Full maintenance, repairs, spare parts &amp; accessories. Every device need, one destination, handled by experts who genuinely care.</p>
+        </div>
+        <div class="fi-right">
+          <div class="fi-pill">Screen Repair</div>
+          <div class="fi-pill">Battery Replacement</div>
+          <div class="fi-pill">Accessories</div>
+          <div class="fi-pill">Spare Parts</div>
+        </div>
+      </div>
+
+      <div class="fi rv" data-delay="80">
+        <div class="fi-num" aria-hidden="true">02</div>
+        <div class="fi-left">
+          <div class="fi-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+              <path d="M12 3l2.1 5.5H20l-4.6 3.5 1.8 5.7L12 14.5l-5.2 3.2 1.8-5.7L4 8.5h5.9z"
+                stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h3>Courses &amp; Training</h3>
+          <p>Real skills, hands-on training in mobile technology. From beginner to expert — taught by practitioners, not just instructors.</p>
+        </div>
+        <div class="fi-right">
+          <div class="fi-pill">Mobile Tech</div>
+          <div class="fi-pill">Hands-On</div>
+          <div class="fi-pill">Certified</div>
+          <div class="fi-pill">Expert Trainers</div>
+        </div>
+      </div>
+
+      <div class="fi rv" data-delay="160">
+        <div class="fi-num" aria-hidden="true">03</div>
+        <div class="fi-left">
+          <div class="fi-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+              <path d="M12 2l2.4 7.4H22l-6.2 4.5 2.4 7.3L12 17l-6.2 4.2 2.4-7.3L2 9.4h7.6z"
+                stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h3>5-Star Service</h3>
+          <p>Professional, organized, obsessive. We don't just fix your phone — we redefine what a mobile store experience should feel like.</p>
+        </div>
+        <div class="fi-right">
+          <div class="fi-pill">Same Day</div>
+          <div class="fi-pill">Warranty</div>
+          <div class="fi-pill">Professional</div>
+          <div class="fi-pill">Trusted</div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══ ABOUT ════════════════════════════════════════ -->
+  <section class="about" id="about">
+    <div class="about-inner">
+
+      <div class="ab-left rv">
+        <div class="ab-eye">The Story</div>
+        <h2 class="ab-title">
+          More Than<br/>
+          <span>A Store.</span>
+        </h2>
+        <p class="ab-p">Born from a simple frustration: <strong>why should you visit five different places for one phone problem?</strong></p>
+        <p class="ab-p">Al-Ostaz brings maintenance, accessories, and education together — professional, reliable, built entirely for you.</p>
+      </div>
+
+      <div class="ab-right rv" data-delay="150">
+        <div class="abr-head">— Roadmap</div>
+        <div class="abr-item">
+          <div class="abr-n">01</div>
+          <div class="abr-t">
+            <strong>AI Chatbot</strong>
+            <span>Intelligent 24/7 customer support — Coming Soon</span>
+          </div>
+          <div class="abr-dot"></div>
+        </div>
+        <div class="abr-item">
+          <div class="abr-n">02</div>
+          <div class="abr-t">
+            <strong>Dark Mode</strong>
+            <span>Full dark experience across all devices — In Progress</span>
+          </div>
+          <div class="abr-dot"></div>
+        </div>
+        <div class="abr-item">
+          <div class="abr-n">03</div>
+          <div class="abr-t">
+            <strong>Mobile App</strong>
+            <span>Native iOS &amp; Android — Planned Next Phase</span>
+          </div>
+          <div class="abr-dot"></div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══ TEAM ═════════════════════════════════════════ -->
+  <section class="team" id="team">
+    <div class="team-head rv">
+      <div>
+        <div class="sh-eye">The Builders</div>
+        <h2 class="sh-title">Meet The<br/><em>Team.</em></h2>
+      </div>
+      <p class="team-head-sub">Two developers. One shared vision. Built inside the ALX Software Engineering Program.</p>
+    </div>
+
+    <div class="team-grid">
+
+      <div class="tc rv">
+        <div class="tc-vis">
+          <div class="tc-bg" aria-hidden="true">ME</div>
+          <div class="tc-scan" aria-hidden="true"></div>
+          <div class="tc-mono">
+            <strong>MUNA</strong>
+            role: front-end<br/>
+            status: active<br/>
+            location: cairo
+          </div>
+          <div class="tc-badge">// Front-End Developer</div>
+        </div>
+        <div class="tc-body">
+          <h3>Muna Elmetwally</h3>
+          <p>Forensic linguistics specialist turned software engineer. Building beautiful, precise interfaces at ALX SE.</p>
+          <div class="tc-links">
+            <a href="https://www.linkedin.com/in/mona-elmetwally-05a6571a6" target="_blank" rel="noopener" class="tc-lnk">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-4 0v7H10v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+              LinkedIn
+            </a>
+            <a href="https://github.com/Muna-Elmetwally" target="_blank" rel="noopener" class="tc-lnk">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg>
+              GitHub
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="tc rv" data-delay="150">
+        <div class="tc-vis">
+          <div class="tc-bg" aria-hidden="true">RT</div>
+          <div class="tc-scan" aria-hidden="true"></div>
+          <div class="tc-mono">
+            <strong>RAMY</strong>
+            role: back-end<br/>
+            status: active<br/>
+            location: cairo
+          </div>
+          <div class="tc-badge">// Back-End Developer</div>
+        </div>
+        <div class="tc-body">
+          <h3>Ramy Al Turkey</h3>
+          <p>Full-stack developer building scalable systems and studying software engineering at ALX, Cairo.</p>
+          <div class="tc-links">
+            <a href="https://www.linkedin.com/in/ramy-mohamed2023/" target="_blank" rel="noopener" class="tc-lnk">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-4 0v7H10v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+              LinkedIn
+            </a>
+            <a href="https://github.com/revolk" target="_blank" rel="noopener" class="tc-lnk">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg>
+              GitHub
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══ CONTACT ══════════════════════════════════════ -->
+  <section class="contact" id="contact">
+    <div class="cnt-inner">
+      <div class="cnt-top rv">
+        <div class="cnt-ey">Get In Touch</div>
+        <h2 class="cnt-title">
+          Let's<br/>
+          <span>Talk.</span>
+        </h2>
+      </div>
+      <div class="cnt-grid">
+        <a href="mailto:finalrevolk@gmail.com" class="cc rv">
+          <div class="cc-label">Email · Ramy</div>
+          <strong>Ramy Al Turkey</strong>
+          <span>finalrevolk@gmail.com</span>
+          <div class="cc-arr">↗</div>
+        </a>
+        <a href="mailto:munaelmetwally2397@gmail.com" class="cc rv" data-delay="100">
+          <div class="cc-label">Email · Muna</div>
+          <strong>Muna Elmetwally</strong>
+          <span>munaelmetwally2397@gmail.com</span>
+          <div class="cc-arr">↗</div>
+        </a>
+        <a href="https://github.com/Muna-Elmetwally/E-Commerce-Project" target="_blank" rel="noopener" class="cc rv" data-delay="200">
+          <div class="cc-label">Repository</div>
+          <strong>GitHub</strong>
+          <span>E-Commerce-Project ↗</span>
+          <div class="cc-arr">↗</div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ FOOTER ════════════════════════════════════════ -->
+  <footer>
+    <div class="fl">AL<em>·</em>OSTAZ</div>
+    <div class="fc">© <span id="yr"></span> · Ramy Al Turkey &amp; Muna Elmetwally · ALX SE Program</div>
+    <div class="fsoc">
+      <a href="https://github.com/revolk" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/ramy-mohamed2023/" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
